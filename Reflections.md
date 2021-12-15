@@ -3,6 +3,14 @@
 # Data Types and Operators
 ## Learning
 
+Since starting this course on Monday I have been very distracted by outside factors that have taken me away from the computer. However, despite that I have found the course to be a good pace and the materials used are excellent. I especially like the worksheet format on CoLabs and the ability to work in groups for support is ideal with this new way of working in a post covid world.
 
-Since starting this course onMonday I have been very distracted by outside factors that have taken me away from hte computer. However, despite that I have found the course to be a good pace and the materials used are excellent.
+Having done a little Python prior to this course I have a grasp on the different variable types and the operators but it was good to go over those again and actually use them in functions throughout the worksheets.
+
+## Barriers
+
+For me the main barriers to learning are my own issues with dyslexia, mainly that I sometimes don't read the instructions correctly or new information doesn't go in and stay in the first time. The repetative nature of this course was very helpful and also the problem solving parts really helped me to learn. I also found the quizes and Moodle presentations very helpful.
+
+Other external fators mentioned earlier should be minimised in the future as I'm aware I need to carve out time for my own learning. However, I aslo seem to learn better in the evenings when there are generally less distractions but no too late.
+
 
