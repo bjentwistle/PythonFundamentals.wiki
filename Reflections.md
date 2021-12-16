@@ -13,4 +13,25 @@ For me the main barriers to learning are my own issues with dyslexia, mainly tha
 
 Other external fators mentioned earlier should be minimised in the future as I'm aware I need to carve out time for my own learning. However, I aslo seem to learn better in the evenings when there are generally less distractions but no too late.
 
+# Selection
+## Learning
+I found this section a bit harder than I thought, quite often getting stuck when the wrong output was returned. I asked for some help and the issues were solved pretty quickly. Again the materials were excellent and I appreciated having people around that could help me. I also enjoyed it when I could hlep others too.
+
+## Barriers
+I think distractions are the worst for me and I definitely learn better in the early evening to late night. However, I make more mistales when I'm tired causing frustration.
+
+# Loops
+## Learning
+I think I found the WHILE loops worksheet incredibily difficult because I don't have a good grasp of the flow of the decisions. I need to go back over my logic learning and perhaps draw flow charts to help me visialise the paths various while/if loops can take. I struggled to undersatnd when a while loop would break out and end the programme. FOR loops were much easier to understand and they will terminate after the set number of iterations so less issues on that worksheet.
+
+## Barriers
+As I mentioned I don't have a good grasp of the flow of decisions when a WHILE loop is involved so I will have to revisit that before the main course starts next year.
+
+
+
+
+
+
+
+
 
