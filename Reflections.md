@@ -27,6 +27,22 @@ I think I found the WHILE loops worksheet incredibily difficult because I don't 
 ## Barriers
 As I mentioned I don't have a good grasp of the flow of decisions when a WHILE loop is involved so I will have to revisit that before the main course starts next year.
 
+# Group task - mini hackathon
+## Learning
+
+Team 2:
+Discuss how you worked as team
+• excellent teamwork, clear and effective communication, task was delegated based on level of individuals skills and knowledge. Thanks to Becky for your fantastic leadership skills and professional knowledge. Thanks to everyone
+Were you working methods effective?
+• Yes, we had met our goals and achieved end of project results.
+What would you change if you were to do something like this again?
+• After reviewing team one’s presentation, we realizes we could have spent the last five minutes to help Becky to organise the best way to present and demonstrate our work.
+
+I would agree with the review above. I really enjoyed the group working once we got to grips with the aims and who was doing what task, it all went smoothly after that. I think I could have dealt with the collation of our combined functions a bit better as there were a lot of errors caused by indentation and me not checking the order of my function being called etc. But all good learning experience.
+
+#Barriers
+The only barriers during the team work was time management but we still managed to finish in time. 
+
 
 
 
